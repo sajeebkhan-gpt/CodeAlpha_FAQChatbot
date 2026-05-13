@@ -1,42 +1,75 @@
-  # CodeAlpha_FAQChatbot
+# CodeAlpha FAQ Chatbot
 
-**AI Learning FAQ Chatbot** for CodeAlpha Artificial Intelligence Internship.
+A modern AI Learning FAQ Chatbot built using Python Flask and Natural Language Processing for the CodeAlpha Artificial Intelligence Internship.
 
-## Project Overview
-A beginner-friendly FAQ chatbot that answers questions related to Artificial Intelligence, Machine Learning, Deep Learning, Data Science, NLP, Computer Vision, and AI career guidance.
+This chatbot answers beginner-friendly questions about Artificial Intelligence, Machine Learning, Deep Learning, Data Science, NLP, Computer Vision, Python for AI, and AI career paths.
+
+It uses a fixed FAQ dataset and matches user questions with the most relevant FAQ using TF-IDF Vectorization and Cosine Similarity.
+
+---
+
+## Project Preview
+
+![FAQ Chatbot Preview](screenshots/faq-chatbot-preview.png)
+
+---
 
 ## Features
-- 55+ carefully selected AI-related FAQs
-- TF-IDF + Cosine Similarity matching
-- Modern, responsive chat interface
+
+- AI learning FAQ chatbot
+- Answers questions from a fixed FAQ dataset
+- NLP-based question matching
+- TF-IDF Vectorization
+- Cosine Similarity
+- Similarity threshold with fallback response
+- Modern responsive chat interface
+- User and bot message bubbles
 - Suggested question buttons
 - Bot typing animation
-- Message timestamps
-- Clear chat functionality
-- Fallback response when no good match is found
+- Timestamp for messages
+- Clear chat button
+
+---
 
 ## Technologies Used
-- **Backend**: Python + Flask
-- **NLP**: scikit-learn (TfidfVectorizer + cosine_similarity)
-- **Frontend**: HTML5, CSS3, JavaScript
-- No external AI APIs used
 
-## NLP Approach
-The chatbot converts all FAQ questions and user input into TF-IDF vectors and uses cosine similarity to find the most relevant answer.
+- Python
+- Flask
+- Scikit-learn
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## How It Works
+
+1. User enters a question.
+2. The chatbot compares the question with FAQ questions.
+3. TF-IDF converts text into numerical form.
+4. Cosine Similarity finds the closest FAQ question.
+5. The chatbot returns the most relevant answer.
+6. If no good match is found, it shows a fallback message.
+
+---
 
 ## Folder Structure
-(See project structure above)
 
-## Installation Steps
-```bash
-# 1. Clone or download the project
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-
-pip install -r requirements.txt
-python app.py
+```text
+CodeAlpha_FAQChatbot/
+│
+├── app.py
+├── faq_data.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+├── templates/
+│   └── index.html
+│
+└── screenshots/
+    └── faq-chatbot-preview.png
