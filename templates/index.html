@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning FAQ Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Learning FAQ Chatbot</h1>
+            <p>CodeAlpha AI Internship</p>
+        </header>
+
+        <div id="chat-container" class="chat-container"></div>
+
+        <div class="suggested-questions">
+            <h3>Suggested Questions</h3>
+            <div id="suggested-btns"></div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Ask any AI-related question...">
+            <button id="send-btn">Send</button>
+            <button id="clear-btn">Clear Chat</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
